@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reforço Escolar</title>
+<style type="text/css">@font-face {font-family:'Patrick Hand';font-style:normal;font-weight:400;src:url(/cf-fonts/s/patrick-hand/5.2.8/latin/400/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Patrick Hand';font-style:normal;font-weight:400;src:url(/cf-fonts/s/patrick-hand/5.2.8/latin-ext/400/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Patrick Hand';font-style:normal;font-weight:400;src:url(/cf-fonts/s/patrick-hand/5.2.8/vietnamese/400/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Nunito';font-style:normal;font-weight:400;src:url(/cf-fonts/v/nunito/5.2.7/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Nunito';font-style:normal;font-weight:400;src:url(/cf-fonts/v/nunito/5.2.7/cyrillic/wght/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'Nunito';font-style:normal;font-weight:400;src:url(/cf-fonts/v/nunito/5.2.7/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Nunito';font-style:normal;font-weight:400;src:url(/cf-fonts/v/nunito/5.2.7/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Nunito';font-style:normal;font-weight:400;src:url(/cf-fonts/v/nunito/5.2.7/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Nunito';font-style:normal;font-weight:700;src:url(/cf-fonts/v/nunito/5.2.7/cyrillic/wght/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'Nunito';font-style:normal;font-weight:700;src:url(/cf-fonts/v/nunito/5.2.7/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Nunito';font-style:normal;font-weight:700;src:url(/cf-fonts/v/nunito/5.2.7/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Nunito';font-style:normal;font-weight:700;src:url(/cf-fonts/v/nunito/5.2.7/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Nunito';font-style:normal;font-weight:700;src:url(/cf-fonts/v/nunito/5.2.7/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Nunito';font-style:normal;font-weight:800;src:url(/cf-fonts/v/nunito/5.2.7/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Nunito';font-style:normal;font-weight:800;src:url(/cf-fonts/v/nunito/5.2.7/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Nunito';font-style:normal;font-weight:800;src:url(/cf-fonts/v/nunito/5.2.7/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Nunito';font-style:normal;font-weight:800;src:url(/cf-fonts/v/nunito/5.2.7/cyrillic/wght/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'Nunito';font-style:normal;font-weight:800;src:url(/cf-fonts/v/nunito/5.2.7/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}</style>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<style>
+:root{--board:#2f5d50;--wood:#b5835a;--yellow:#ffd54f;--pink:#ff8a80;--blue:#4fc3f7;--paper:#fffdf5;--ink:#2b2b2b}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Nunito',sans-serif;color:var(--ink);background:#fff8e1;
+background-image:linear-gradient(#e3f2fd 1px,transparent 1px);background-size:100% 32px}
+h1,h2,h3,.chalk{font-family:'Patrick Hand',cursive}
+nav{display:flex;justify-content:space-between;align-items:center;padding:14px 28px;background:var(--wood);border-bottom:6px solid #8d6240;position:sticky;top:0;z-index:9}
+nav b{font-family:'Patrick Hand';font-size:1.7rem;color:#fff}
+nav a{color:#fff;text-decoration:none;margin-left:18px;font-weight:700;cursor:pointer}
+.hero{background:var(--board);color:#fff;text-align:center;padding:70px 20px 90px;border-bottom:14px solid var(--wood);position:relative}
+.hero h1{font-size:clamp(2.4rem,7vw,4.5rem);text-shadow:2px 2px 0 rgba(0,0,0,.3)}
+.hero p{max-width:600px;margin:14px auto 28px;font-size:1.2rem;opacity:.95}
+.deco{font-size:2.4rem;letter-spacing:14px}
+.btn{display:inline-block;background:var(--yellow);color:#333;font-weight:800;border:none;padding:14px 32px;border-radius:40px;font-size:1.1rem;cursor:pointer;box-shadow:0 5px 0 #c9a227;transition:.15s;font-family:inherit;text-decoration:none}
+.btn:hover{transform:translateY(2px);box-shadow:0 3px 0 #c9a227}
+section{max-width:1000px;margin:0 auto;padding:50px 20px}
+h2{font-size:2.3rem;text-align:center;margin-bottom:26px;color:var(--board)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px}
+.card{background:var(--paper);border-radius:14px;padding:24px;text-align:center;box-shadow:0 6px 14px rgba(0,0,0,.12);border-top:8px solid var(--blue)}
+.card:nth-child(2){border-color:var(--pink)}.card:nth-child(3){border-color:var(--yellow)}.card:nth-child(4){border-color:#81c784}
+.card .e{font-size:2.6rem}
+.card h3{font-size:1.5rem;margin:8px 0}
+.price{background:var(--board);color:#fff;border-radius:20px;padding:34px;text-align:center;border:8px solid var(--wood)}
+.price .v{font-family:'Patrick Hand';font-size:4rem;color:var(--yellow)}
+.formbox{background:var(--paper);border-radius:18px;padding:30px;box-shadow:0 8px 20px rgba(0,0,0,.15);border-left:14px solid var(--pink)}
+label{display:block;font-weight:800;margin:18px 0 6px}
+input,select,textarea{width:100%;padding:12px;border:2px solid #d7ccc8;border-radius:10px;font:inherit;background:#fff}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--blue)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:700px){
+ body{overflow-x:hidden;background-size:100% 28px}
+ nav{position:relative;display:block;padding:12px 10px 10px;text-align:center;border-bottom-width:5px}
+ nav b{display:block;font-size:1.55rem;margin-bottom:10px}
+ nav>div{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;width:100%}
+ nav a{display:flex;align-items:center;justify-content:center;min-height:42px;margin:0;padding:8px 4px;border-radius:9px;background:rgba(255,255,255,.13);font-size:.88rem;line-height:1.1}
+ .hero{padding:42px 16px 55px;border-bottom-width:10px}
+ .hero h1{font-size:2.65rem;line-height:1.05;margin-top:7px}
+ .hero p{font-size:1.05rem;line-height:1.55;margin:13px auto 24px}
+ .deco{font-size:1.75rem;letter-spacing:7px;white-space:nowrap}
+ section{padding:34px 15px}
+ h2{font-size:2rem;line-height:1.12;margin-bottom:20px}
+ .cards{grid-template-columns:1fr;gap:14px}
+ .card{padding:20px 17px}
+ .price{padding:27px 15px;border-width:6px;border-radius:16px}
+ .price .v{font-size:3.4rem}
+ .formbox{padding:22px 15px;border-left-width:8px;border-radius:14px}
+ .row{grid-template-columns:1fr;gap:0}
+ label{margin-top:17px;line-height:1.35}
+ input,select,textarea{font-size:16px;min-height:48px}
+ textarea{min-height:110px}
+ .btn{max-width:100%;padding:13px 24px;font-size:1rem}
+ .ok{padding:24px 5px}
+ #login,#panel{padding:34px 12px}
+ .login-box{padding:25px 18px}
+ .tools{display:grid;grid-template-columns:1fr;gap:9px}
+ .tools select,.tools .btn{width:100%;min-height:44px}
+ .tools .tag{justify-self:start}
+ .tw{overflow:visible}
+ table,thead,tbody,tr,th,td{display:block;width:100%}
+ thead{display:none}
+ table{background:transparent;box-shadow:none;overflow:visible}
+ tbody{display:grid;gap:14px}
+ tr{background:#fff;border-radius:13px;padding:12px;box-shadow:0 4px 12px rgba(0,0,0,.1)}
+ td{display:grid;grid-template-columns:92px minmax(0,1fr);gap:8px;padding:8px 5px;border-bottom:1px solid #eee;overflow-wrap:anywhere}
+ td::before{font-weight:800;color:var(--board)}
+ td:nth-child(1)::before{content:'Aluno'}
+ td:nth-child(2)::before{content:'Idade'}
+ td:nth-child(3)::before{content:'Série'}
+ td:nth-child(4)::before{content:'Nível'}
+ td:nth-child(5)::before{content:'Objetivo'}
+ td:nth-child(6)::before{content:'Responsável'}
+ td:nth-child(7)::before{content:'Obs.'}
+ td:nth-child(8){display:block;text-align:right;border:0}
+ td[colspan]{display:block;text-align:center!important}
+ td[colspan]::before{content:none}
+ footer{padding:21px 15px;font-size:.92rem}
+}
+@media(max-width:360px){
+ nav a{font-size:.78rem}
+ .deco{font-size:1.5rem;letter-spacing:4px}
+ .hero h1{font-size:2.35rem}
+ td{grid-template-columns:80px minmax(0,1fr)}
+}
+.ok{display:none;text-align:center;padding:30px}
+.ok .e{font-size:4rem}
+footer{background:var(--wood);color:#fff;text-align:center;padding:24px}
+.hidden{display:none}
+/* admin */
+#login,#panel{max-width:1000px;margin:0 auto;padding:50px 20px}
+.login-box{max-width:380px;margin:auto;background:var(--paper);padding:30px;border-radius:16px;text-align:center;box-shadow:0 6px 16px rgba(0,0,0,.15)}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 4px 12px rgba(0,0,0,.1)}
+th{background:var(--board);color:#fff;text-align:left;padding:12px}
+td{padding:12px;border-bottom:1px solid #eee;vertical-align:top;font-size:.93rem}
+.tw{overflow-x:auto}
+.tools{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:18px;align-items:center}
+.tools select{width:auto}
+.tag{background:#e1f5fe;border-radius:20px;padding:3px 10px;font-weight:700;font-size:.8rem;display:inline-block}
+.del{background:none;border:none;cursor:pointer;font-size:1.2rem}
+</style>
+</head>
+<body>
+<nav><b>✏️ Reforço da Tia</b><div><a onclick="go('home')">Início</a><a onclick="go('cadastro')">Matrícula</a><a onclick="go('admin')">🔒 Admin</a></div></nav>
+
+<div id="site">
+<div class="hero" id="home">
+<div class="deco">📚 ✏️ 🍎 🔬</div>
+<h1>Reforço Escolar</h1>
+<p>Aulas de reforço com carinho e atenção. Todo dia, 1 hora de aprendizado para o seu filho ir mais longe!</p>
+<a class="btn" href="#cadastro" onclick="go('cadastro')">Matricular meu filho</a>
+</div>
+
+<section>
+<h2>Por que escolher o nosso reforço?</h2>
+<div class="cards">
+<div class="card"><div class="e">👩‍🏫</div><h3>Atenção especial</h3><p>Cada aluno é acompanhado de perto, no seu ritmo.</p></div>
+<div class="card"><div class="e">🕐</div><h3>1 hora por dia</h3><p>Rotina diária que cria o hábito de estudar.</p></div>
+<div class="card"><div class="e">🎯</div><h3>Foco no objetivo</h3><p>Plano pensado conforme a meta dos pais e da escola.</p></div>
+<div class="card"><div class="e">💛</div><h3>Ambiente acolhedor</h3><p>Aprender com alegria e confiança.</p></div>
+</div>
+</section>
+
+<section>
+<div class="price">
+<h3 style="font-size:1.8rem">Investimento mensal</h3>
+<div class="v">R$ 110</div>
+<p>por mês · 1 hora de aula por dia</p>
+</div>
+</section>
+
+<section id="cadastro">
+<h2>📝 Ficha de matrícula</h2>
+<div class="formbox">
+<form id="f">
+<div class="row">
+<div><label>Nome do responsável</label><input name="resp" required></div>
+<div><label>WhatsApp</label><input name="tel" type="tel" placeholder="(85) 9 0000-0000" required></div>
+</div>
+<label>Nome do aluno</label><input name="aluno" required>
+<label>1) Qual a idade do aluno?</label>
+<select name="idade" required><option value="">Selecione</option>
+<script>for(let i=4;i<=17;i++)document.write(`<option>${i} anos</option>`)</script></select>
+<label>2) Em que ano/série escolar ele está?</label>
+<select name="serie" required><option value="">Selecione</option>
+<option>Educação Infantil</option><option>1º ano</option><option>2º ano</option><option>3º ano</option><option>4º ano</option><option>5º ano</option><option>6º ano</option><option>7º ano</option><option>8º ano</option><option>9º ano</option><option>Ensino Médio</option></select>
+<label>3) Como você avalia o nível atual do aluno?</label>
+<select name="nivel" required><option value="">Selecione</option>
+<option>Iniciante (muita dificuldade)</option><option>Intermediário (dificuldade em algumas matérias)</option><option>Avançado (vai bem, quer evoluir)</option></select>
+<label>4) Qual o principal objetivo do reforço?</label>
+<select name="objetivo" required><option value="">Selecione</option>
+<option>Melhorar as notas</option><option>Aprender a ler e escrever</option><option>Recuperação de matéria</option><option>Reforçar a base</option><option>Ajuda com tarefas e rotina de estudo</option><option>Preparação para provas</option></select>
+<label>5) Em quais matérias ele mais precisa de ajuda?</label>
+<textarea name="materias" rows="3" placeholder="Ex.: Matemática, Português, leitura... e algo que devemos saber sobre ele(a)" required></textarea>
+<div style="text-align:center;margin-top:26px"><button class="btn" type="submit">Enviar matrícula 🚀</button></div>
+</form>
+<div class="ok" id="ok"><div class="e">🎉</div><h3 style="font-size:2rem">Cadastro enviado!</h3><p>Em breve entraremos em contato pelo WhatsApp.</p><br><button class="btn" onclick="resetForm()">Novo cadastro</button></div>
+</div>
+</section>
+</div>
+
+<div id="login" class="hidden">
+<div class="login-box"><div style="font-size:3rem">🔒</div><h2>Área administrativa</h2>
+<input type="email" id="email" value="henriquegnw@gmail.com" placeholder="E-mail" autocomplete="username"><br><br>
+<input type="password" id="pw" placeholder="Senha" autocomplete="current-password" onkeydown="if(event.key==='Enter')entrar()"><br><br>
+<button class="btn" id="loginBtn" onclick="entrar()">Entrar</button><p id="err" style="color:#c62828;margin-top:10px"></p></div>
+</div>
+
+<div id="panel" class="hidden">
+<h2>📋 Painel dos alunos</h2>
+<div class="tools">
+<span id="count" class="tag"></span>
+<select id="fSerie" onchange="render()"><option value="">Todas as séries</option></select>
+<select id="fNivel" onchange="render()"><option value="">Todos os níveis</option><option>Iniciante</option><option>Intermediário</option><option>Avançado</option></select>
+<select id="fObj" onchange="render()"><option value="">Todos os objetivos</option></select>
+<select id="ord" onchange="render()"><option value="idade">Ordenar: idade</option><option value="serie">Ordenar: série</option><option value="nivel">Ordenar: nível</option><option value="objetivo">Ordenar: objetivo</option></select>
+<button class="btn" style="padding:8px 18px;font-size:.9rem" onclick="sair()">Sair</button>
+</div>
+<div class="tw"><table><thead><tr><th>Aluno</th><th>Idade</th><th>Série</th><th>Nível</th><th>Objetivo</th><th>Responsável</th><th>Obs.</th><th></th></tr></thead><tbody id="tb"></tbody></table></div>
+</div>
+
+<footer>✏️ Reforço Escolar · 1h por dia · R$ 110/mês</footer>
+
+<script>
+const SUPABASE_URL='https://wzulymzlreopecouwiln.supabase.co';
+const SUPABASE_KEY='sb_publishable_FhYmNeV1rxJgsyh-JecXSw_-W67gAgT';
+const ADMIN_EMAIL='henriquegnw@gmail.com';
+const db=window.supabase.createClient(SUPABASE_URL,SUPABASE_KEY);
+let alunos=[];
+
+async function go(p){
+ const adm=p==='admin';
+ document.getElementById('site').classList.toggle('hidden',adm);
+ document.getElementById('login').classList.add('hidden');
+ document.getElementById('panel').classList.add('hidden');
+ if(adm){
+  const {data:{session}}=await db.auth.getSession();
+  if(session?.user?.email===ADMIN_EMAIL) await showPanel();
+  else document.getElementById('login').classList.remove('hidden');
+ } else if(p!=='home') setTimeout(()=>document.getElementById(p).scrollIntoView({behavior:'smooth'}),50);
+ else window.scrollTo(0,0);
+}
+
+document.getElementById('f').addEventListener('submit',async e=>{
+ e.preventDefault();
+ const btn=e.target.querySelector('button[type="submit"]');
+ const original=btn.textContent;
+ btn.disabled=true;btn.textContent='Enviando...';
+ const d=Object.fromEntries(new FormData(e.target));
+ const {error}=await db.from('alunos').insert({
+  responsavel:d.resp,telefone:d.tel,aluno:d.aluno,idade:d.idade,
+  serie:d.serie,nivel:d.nivel,objetivo:d.objetivo,materias:d.materias
+ });
+ btn.disabled=false;btn.textContent=original;
+ if(error){alert('Não foi possível enviar a matrícula. Confira a internet e tente novamente.');console.error(error);return}
+ e.target.style.display='none';document.getElementById('ok').style.display='block';
+});
+
+function resetForm(){const f=document.getElementById('f');f.reset();f.style.display='block';document.getElementById('ok').style.display='none'}
+
+async function entrar(){
+ const email=document.getElementById('email').value.trim().toLowerCase();
+ const password=document.getElementById('pw').value;
+ const err=document.getElementById('err');
+ const btn=document.getElementById('loginBtn');
+ err.textContent='';
+ if(email!==ADMIN_EMAIL){err.textContent='Acesso não autorizado';return}
+ btn.disabled=true;btn.textContent='Entrando...';
+ const {data,error}=await db.auth.signInWithPassword({email,password});
+ btn.disabled=false;btn.textContent='Entrar';
+ if(error||data.user?.email!==ADMIN_EMAIL){
+  if(data.user) await db.auth.signOut();
+  err.textContent='E-mail ou senha incorretos';return;
+ }
+ document.getElementById('pw').value='';
+ await showPanel();
+}
+
+async function sair(){await db.auth.signOut();document.getElementById('pw').value='';go('home')}
+
+async function showPanel(){
+ document.getElementById('login').classList.add('hidden');
+ document.getElementById('panel').classList.remove('hidden');
+ tb.innerHTML='<tr><td colspan="8" style="text-align:center;padding:30px">Carregando alunos...</td></tr>';
+ const {data,error}=await db.from('alunos').select('*').order('criado_em',{ascending:false});
+ if(error){
+  tb.innerHTML='<tr><td colspan="8" style="text-align:center;padding:30px;color:#c62828">Não foi possível carregar os alunos.</td></tr>';
+  console.error(error);return;
+ }
+ alunos=data||[];fill();render();
+}
+
+function fill(){
+ const opts=(id,key)=>{const s=document.getElementById(id),cur=s.value;
+  [...new Set(alunos.map(x=>x[key]).filter(Boolean))].forEach(v=>{if(![...s.options].some(o=>o.value===v||o.text===v))s.add(new Option(v,v))});s.value=cur};
+ opts('fSerie','serie');opts('fObj','objetivo');
+}
+
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function render(){
+ let a=[...alunos];
+ const s=fSerie.value,n=fNivel.value,o=fObj.value,k=ord.value;
+ a=a.filter(x=>(!s||x.serie===s)&&(!n||x.nivel.startsWith(n))&&(!o||x.objetivo===o));
+ a.sort((x,y)=>k==='idade'?parseInt(x.idade)-parseInt(y.idade):String(x[k]).localeCompare(String(y[k]),'pt'));
+ count.textContent=a.length+' aluno(s)';
+ tb.innerHTML=a.map(x=>`<tr><td><b>${esc(x.aluno)}</b><br><small>${new Date(x.criado_em).toLocaleDateString('pt-BR')}</small></td><td>${esc(x.idade)}</td><td>${esc(x.serie)}</td><td><span class="tag">${esc(x.nivel.split(' ')[0])}</span></td><td>${esc(x.objetivo)}</td><td>${esc(x.responsavel)}<br><a href="https://wa.me/55${esc(x.telefone.replace(/\D/g,''))}" target="_blank" rel="noopener">${esc(x.telefone)}</a></td><td>${esc(x.materias)}</td><td><button class="del" title="Excluir" onclick="del(${x.id})">🗑️</button></td></tr>`).join('')||'<tr><td colspan="8" style="text-align:center;padding:30px">Nenhum aluno cadastrado ainda.</td></tr>';
+}
+
+async function del(id){
+ if(!confirm('Excluir este aluno?'))return;
+ const {error}=await db.from('alunos').delete().eq('id',id);
+ if(error){alert('Não foi possível excluir o aluno.');console.error(error);return}
+ alunos=alunos.filter(x=>x.id!==id);render();
+}
+</script>
+</body>
+</html>
